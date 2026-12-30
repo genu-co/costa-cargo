@@ -1,0 +1,274 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src 'self'; connect-src 'self' https://app.genu.cm; worker-src 'self'; form-action 'self'; base-uri 'none'"><meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Où est mon colis ? · Costa Cargo</title>
+<meta name="description" content="Suivez votre colis de la Chine au Cameroun et découvrez les services de Costa."><meta name="robots" content="noindex,nofollow">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Costa Cargo"><meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Costa Cargo : suivre un colis"><meta property="og:description" content="Suivez votre colis de la Chine au Cameroun et découvrez les services de Costa.">
+<meta property="og:url" content="https://costa-cargo.genu.cm/"><meta property="og:image" content="https://costa-cargo.genu.cm/images/preview.jpg?v=4588fbbf86">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/images/icon.png?v=afad353b0f"><link rel="apple-touch-icon" href="/images/icon.png?v=afad353b0f">
+<script>
+(function () {
+  var d = document.documentElement, mq = window.matchMedia ? matchMedia("(prefers-color-scheme: dark)") : null;
+  function sombre() { var c = "auto"; try { c = localStorage.getItem("genu_theme") || "auto"; } catch (e) {  } return c === "dark" || (c !== "light" && !!mq && mq.matches); }
+  function barre() { return sombre() ? "#0b141a" : "#ffffff"; }
+  function appliquer() {
+    d.setAttribute("data-theme", sombre() ? "dark" : "light");
+    var a = document.getElementById("app"), t = document.querySelector('meta[name="theme-color"]');
+    if (t && (a ? !a.classList.contains("loading") : document.body)) t.content = barre();
+    barresNatives();
+  }
+  function barresNatives() { try { if (window.GenuNative && GenuNative.systemBars) GenuNative.systemBars(sombre()); } catch (e) {  } }
+  document.addEventListener("genunative-ready", barresNatives);
+  window.__genuTheme = { appliquer: appliquer, barre: barre };
+  appliquer();
+  if (mq) { if (mq.addEventListener) mq.addEventListener("change", appliquer); else if (mq.addListener) mq.addListener(appliquer); }
+})();
+</script><style>
+:root{--sai-t:max(env(safe-area-inset-top,0px),var(--sat,0px));--sai-b:max(env(safe-area-inset-bottom,0px),var(--sab,0px))}
+:root{
+--green:#008069;
+--green-press:#006e5a;
+--green-ink:#00705c;
+--green-tint:#e7f6f1;
+--chip-on-bg:#d8fdd2;
+--chip-on-ink:#15603e;
+--text:#111b21;
+--text-2:#5a6a74;
+--text-3:#8696a0;
+--icon:#54656f;
+--link:#027eb5;
+--bg:#ffffff;
+--surface:#f0f2f5;
+--surface-2:#f7f8fa;
+--hairline:#e9edef;
+--outline:#d1d7db;
+--track:rgba(11,20,26,.10);
+--avatar-bg:#dfe5e7;
+--bubble-in:#f0f2f5;
+--bubble-out:#d9fdd3;
+--tick-read:#53bdeb;
+--attention:#d9480f;
+--warn-bg:#fff4e5;
+--warn-ink:#b54708;
+--promo:#d92d20;
+--violet:#7c3aed;
+--violet-soft:#a78bfa;
+--violet-ink:#5b21b6;
+--violet-bg:#f3efff;
+--violet-bg-2:#f8f6ff;
+--violet-line:rgba(124,58,237,.18);
+--accent:var(--accent-p,#111b21);
+--accent-ink:var(--accent);
+--action:#111b21;
+--action-tint:var(--surface);
+--hd-bg:var(--bg);
+--hd-fg:var(--text);
+--hd-fg-dim:var(--text-2);
+--hd-ind:var(--accent);
+--hd-pill:var(--surface);
+--hd-line:var(--hairline);
+--hd-ring:var(--outline);
+--cv-bg:var(--bg);
+--cv-fg:var(--text);
+--cv-fg-dim:var(--text-2);
+--cv-pill:var(--surface);
+--cv-line:var(--hairline);
+--cv-rule:var(--outline);
+--font:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Helvetica,Arial,sans-serif,"Apple Color Emoji","Noto Color Emoji";
+--fw:400;
+--fw-m:500;
+--t-title-l:20px/25px;
+--t-figure:22px/26px;
+--t-title:17px/22px;
+--t-body:16px/21px;
+--t-callout:15px/20px;
+--t-sub:14px/19px;
+--t-foot:13px/17px;
+--t-cap:12px/16px;
+--t-meta:11px/15px;
+--t-preview:17px/23px;
+--wa-t-mini:11px; --wa-t-cap:12px; --wa-t-note:12.5px; --wa-t-small:13px; --wa-t-quote:13.5px; --wa-t-sub:14px; --wa-t-field:15px;
+--wa-t-msg:16px; --wa-t-name:17px; --wa-t-bar:19px; --wa-t-title:20px; --wa-t-av-l:32px; --wa-t-av-xl:42px;
+--wa-fw-sb:600; --wa-fw-b:700;
+--wa-r-xs:3px; --wa-r-s:4px; --wa-r-field:10px; --wa-r-menu:14px; --wa-r-chip:16px; --wa-r-comp:22px;
+--s-2:2px; --s-4:4px; --s-6:6px; --s-8:8px; --s-12:12px; --s-16:16px; --s-20:20px; --s-24:24px;
+--gutter:16px;
+--r-s:6px;
+--r-m:12px;
+--r-full:999px;
+--logo-1:#fde2e1; --logo-2:#dbeafe; --logo-3:#dcfce7; --logo-4:#fef3c7; --logo-5:#ede9fe; --logo-6:#cffafe; --logo-7:#fce7f3; --logo-8:#e7e5e4;
+--h-header:48px;
+--h-chat-header:56px;
+--h-field:48px;
+--h-fab:56px;
+--h-row:60px;
+--h-cap:32px;
+--h-btn:36px;
+--icon-l:24px;
+--icon-m:22px;
+--icon-s:16px;
+--stroke:1.75;
+--shadow-fab:0 2px 6px rgba(11,20,26,.16),0 6px 16px rgba(11,20,26,.12);
+--d-press:80ms;
+--d-fast:120ms;
+--d-base:200ms;
+--d-slow:250ms;
+--e-out:cubic-bezier(.2,0,0,1);
+--e-in:cubic-bezier(.4,0,1,1);
+--press:rgba(11,20,26,.08);
+color-scheme:light;
+--scrim:rgba(11,20,26,.32);
+--inv:#111b21;
+--rec-ink:#d93025;
+--danger-ink:#b42318;
+--good:#1f7a3a;
+--on-fill:#fff; --rec:#d93025; --ia:#7b3fe4; --quote-a:#08cb9a; --quote-b:#a48efc;
+--plate:#fff; --on-fill-ink:#111b21; --on-fill-2:rgba(255,255,255,.84); --mask:#000;
+--relay-grey:#667781; --relay-line:#d1d7db;
+--viewer-bg:#111b21; --viewer-fg:#e9edef; --viewer-line:#3b4a54;
+--media-bg:#000; --on-media-2:rgba(255,255,255,.75); --media-veil:rgba(255,255,255,.15); --media-ring:rgba(255,255,255,.35);
+--media-chip:rgba(11,20,26,.6); --media-scrim:rgba(0,0,0,.5); --media-warn:#ffd27a;
+--file-doc:#5b8def; --file-pdf:#e2534a; --file-vid:#54656f;
+--danger-fill:#b42318; --teal-fill:#0a7d6b; --teal-mic:#008069; --mention-me:#027eb5; --rec-halo:rgba(217,48,37,.45);
+--shade:rgba(0,0,0,.18); --shade-drag:rgba(11,20,26,.4); --shade-sheet:rgba(11,20,26,.28); --shade-bubble:rgba(11,20,26,.13);
+--code-bg:rgba(127,127,127,.18); --warn-line:#e5a100;
+--warn-edge:#ffdfb0; --ok-edge:#bfe5cd; --danger-edge:#f5c2bd;
+--ed-bg:#0b0b0b; --ed-panel:#151515; --ed-key:#222; --ed-line:#333; --ed-ink-2:#aebac1;
+--ed-bar:rgba(0,0,0,.6); --ed-hint:rgba(0,0,0,.7); --ed-press:rgba(255,255,255,.12); --ed-on:rgba(255,255,255,.18);
+--ed-accent:#25d366; --ed-accent-ink:#06261a; --ed-noted-bg:#103d2a; --ed-noted-line:#1b6b46; --ed-noted-ink:#7ee2a8;
+--shade-float:rgba(0,0,0,.35);
+--video-card:#005c4b; --video-shade:rgba(11,20,26,.72); --media-fade:rgba(0,0,0,.6); --media-track:rgba(255,255,255,.4); --plate-press:#ddd;
+--wa-av-1:#1a73e8; --wa-av-2:#c2185b; --wa-av-3:#7b3fe4; --wa-av-4:#d84315; --wa-av-5:#00897b; --wa-av-6:#3949ab; --wa-av-7:#5d4037; --wa-av-8:#00838f;
+--wa-wash:color-mix(in srgb,var(--text) 6%,transparent);
+--wa-fa-bg:#233138; --wa-draft:#1fa855;
+--wa-ia-ink:var(--ia);
+--teal-ink:#0a7d6b; --todo:#b26a00; --danger-bg:#fde8e8; --ok-bg:#e3f4ea; --ok-ink:#14532d; --tick-read-ink:#2f9be0;
+--wa-wave:#b4bcc0; --wa-wave-p:#25d366; --mention-bg:#d6ecf7; --mention-ink:#015a82;
+--wa-bg:#ebe6dc; --wa-in:#fff; --wa-out:#d6f6cf; --dj-bg:#fff; --wa-badge:#24d06a;
+}
+:root[data-theme=dark]{
+color-scheme:dark;
+--green:#019d7c; --green-press:#018a6c; --green-ink:#5fe0be; --green-tint:#12302b;
+--chip-on-bg:#103629; --chip-on-ink:#8be3b3;
+--text:#e9edef; --text-2:#9aa8b1; --text-3:#7d8d97; --icon:#aebac1; --link:#53bdeb;
+--bg:#0b141a; --surface:#202c33; --surface-2:#151f26; --hairline:#222d34; --outline:#3b4a54;
+--track:rgba(233,237,239,.16); --avatar-bg:#2a3942;
+--bubble-in:#202c33; --bubble-out:#005c4b; --tick-read:#53bdeb;
+--attention:#ff8a57; --warn-bg:#33240f; --warn-ink:#ffb866; --promo:#f97066;
+--violet:#7c3aed; --violet-soft:#a78bfa; --violet-ink:#c9bafd; --violet-bg:#221a3b; --violet-bg-2:#1b152f; --violet-line:rgba(167,139,250,.32);
+--accent:var(--accent-p,#4f6573); --accent-ink:#a9bcc8; --action:#2a3942;
+--logo-1:#4a2523; --logo-2:#1e3a5f; --logo-3:#1b4332; --logo-4:#4a3a12; --logo-5:#312a5e; --logo-6:#134e4a; --logo-7:#4a1d3a; --logo-8:#3a3836;
+--shadow-fab:0 2px 6px rgba(0,0,0,.5),0 6px 16px rgba(0,0,0,.4);
+--press:rgba(233,237,239,.12);
+--scrim:rgba(0,0,0,.6); --inv:#2a3942; --rec-ink:#f28b82; --danger-ink:#f97066; --good:#5fd38d;
+--teal-ink:#4fd1b5; --todo:#ffb866; --danger-bg:#3a1c1a; --ok-bg:#12302b; --ok-ink:#8be3b3; --tick-read-ink:#53bdeb;
+--wa-wave:#5c6e78; --wa-wave-p:#53bdeb; --mention-bg:#12384a; --mention-ink:#7fd0f5;
+--wa-bg:#0b141a; --wa-in:#202c33; --wa-out:#005c4b; --dj-bg:#202c33; --wa-ia-ink:#b79cff;
+--warn-edge:#4a3515; --ok-edge:#1c5a43; --danger-edge:#5a2a27;
+}
+:root[data-theme=dark] .bub.me .meta{color:#c1d0d6}
+@supports (color:color-mix(in srgb,red,red)){:root[data-theme=dark]{--accent-ink:color-mix(in srgb,var(--accent-p,#a9bcc8) 45%,#fff)}}
+</style><style>
+:where(.primary,.ghost){border:0;background:none}
+.primary,.ghost{display:inline-flex;align-items:center;gap:6px;height:40px;padding:0 20px;border-radius:var(--r-full);font:var(--fw-m) var(--t-sub) var(--font)}
+.primary{background:var(--action);color:var(--on-fill)}
+.ghost{box-shadow:inset 0 0 0 1px var(--outline)}
+</style>
+<style>
+:root{--brand-ink:#1565c0}:root[data-theme=dark]{--brand-ink:#8ab8f0}
+:root,:root[data-theme=dark]{--action:#1565c0}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.45 var(--font);-webkit-tap-highlight-color:transparent}
+.in{max-width:560px;margin:0 auto;padding:0 16px;overflow-wrap:anywhere}
+header.in{display:flex;align-items:center;gap:12px;padding-top:calc(12px + env(safe-area-inset-top))}
+header b{display:block;font-size:18px;line-height:22px;font-weight:500}
+.logo{width:48px;height:48px;flex:none;border-radius:var(--r-m);background:var(--on-fill)}
+.sub{color:var(--text-2);font-size:14px;line-height:19px}
+h1,h2{font-weight:500;margin:0}h1{font-size:24px;line-height:30px;margin:28px 0 16px}h2{font-size:20px;line-height:26px}h2:focus{outline:none}
+section{margin-top:36px}ul,ol{list-style:none;margin:0;padding:0}p{margin:0}
+label{display:block;font-weight:500;margin-bottom:8px}
+input{box-sizing:border-box;width:100%;height:52px;padding:0 14px;border:1px solid var(--outline);border-radius:var(--r-m);background:var(--bg);color:inherit;font:inherit;font-size:18px;text-transform:uppercase}
+input:focus-visible,a:focus-visible,button:focus-visible{outline:2px solid var(--brand-ink);outline-offset:2px}
+form .sub{margin:8px 0 14px}
+.primary,.ghost{box-sizing:border-box;width:100%;min-height:48px;height:auto;padding:12px 20px;justify-content:center;font-size:16px;cursor:pointer}
+.primary{text-decoration:none}.ghost{color:inherit}.primary:active,.ghost:active,.list a:active,.link:active,.tel:active{opacity:.6}
+a,button{touch-action:manipulation;user-select:none;-webkit-user-select:none}
+.link,.tel{display:flex;align-items:center;min-height:44px;color:var(--brand-ink)}.link{justify-content:center;margin-top:4px}
+.tel{text-decoration:none;user-select:text;-webkit-user-select:text}
+#result{margin-top:20px;padding:16px;border-radius:var(--r-m);background:var(--surface);scroll-margin-top:12px}
+#result>p{margin:6px 0 0}#result .primary,#result .ghost{margin-top:16px}
+#result .example,#result .kept{margin:0 0 12px;font-size:14px;line-height:19px}
+.example b{display:inline-block;margin-right:6px;padding:2px 8px;border-radius:var(--r-s);background:var(--warn-bg);color:var(--warn-ink);font-weight:500}
+.steps{margin-top:18px}.steps li{position:relative;display:flex;gap:12px;padding-bottom:20px}.steps li:last-child{padding-bottom:0}
+.steps li:not(:last-child)::before{content:"";position:absolute;left:11px;top:24px;bottom:0;width:2px;background:var(--outline)}
+.steps li.done:not(:last-child)::before{background:var(--brand-ink)}
+.node{box-sizing:border-box;flex:none;display:grid;place-items:center;width:24px;height:24px;border:2px solid var(--outline);border-radius:50%}
+.done .node{border-color:var(--action);background:var(--action);color:var(--on-fill)}
+.current .node{border-color:var(--brand-ink)}.current .node::after{content:"";width:8px;height:8px;border-radius:50%;background:var(--brand-ink)}
+.steps b{display:block;font-weight:400;line-height:24px}.steps .current b{font-weight:500}.upcoming b{color:var(--text-2)}
+.steps p{color:var(--text-2);font-size:14px;line-height:19px}
+svg path{fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.banner{display:block;width:100%;height:auto;margin-top:36px;border-radius:var(--r-m)}.banner+section{margin-top:24px}
+.list{margin-top:8px}.list a{display:flex;align-items:center;gap:14px;padding:10px 0;color:inherit;text-decoration:none}
+.list img{flex:none;width:88px;height:66px;object-fit:cover;border-radius:var(--r-m)}
+.list span{flex:1}.list b,.offices b{display:block;font-weight:500}.list .sub{display:block}.go{flex:none;color:var(--text-2)}
+#contact .sub{margin:6px 0 14px}.offices li{margin-top:16px}.offices p{color:var(--text-2);font-size:14px;line-height:19px}
+footer{height:calc(32px + env(safe-area-inset-bottom))}
+[aria-busy=true] .primary{opacity:.6;pointer-events:none}
+</style></head><body>
+<header class="in"><img class="logo" src="/images/logo.webp?v=2e64f9f2ad" width="178" height="178" alt="" decoding="async"><div><b>Costa Cargo</b><span class="sub">Costa International · Chine – Cameroun</span></div></header>
+<main class="in">
+<h1>Où est mon colis ?</h1>
+<form action="/" method="get" id="track"><label for="ref">Référence du colis</label>
+<input id="ref" name="ref" value="" maxlength="40" autocomplete="off" autocapitalize="characters" autocorrect="off" spellcheck="false" enterkeyhint="search" aria-describedby="hint">
+<p class="sub" id="hint">C’est la référence que Costa vous a donnée.</p><button class="primary">Suivre</button></form>
+<a class="link" id="example" href="/?ref=COSTA-EXEMPLE" data-ref="COSTA-EXEMPLE">Voir un exemple</a>
+<div id="result" role="status" data-kind="" hidden></div>
+<img class="banner" src="/images/parcels.webp?v=d3a2f98485" width="720" height="215" alt="Des colis triés dans un entrepôt" decoding="async" loading=lazy>
+<section><h2>Les services de Costa</h2><p class="sub">Touchez un service pour en parler à Costa sur WhatsApp.</p><ul class="list"><li><a href="https://wa.me/8613037808141?text=Bonjour%20Costa%2C%20je%20voudrais%20des%20informations%20sur%20le%20fret%20a%C3%A9rien."><img class="" src="/images/service-air.webp?v=1d3fa5bd46" width="192" height="144" alt="" decoding="async" loading=lazy><span><b>Fret aérien</b><span class="sub">Vos colis de Chine au Cameroun par avion.</span></span><svg class="go" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a></li><li><a href="https://wa.me/8613037808141?text=Bonjour%20Costa%2C%20je%20voudrais%20des%20informations%20sur%20l%E2%80%99envoi%20express."><img class="" src="/images/service-express.webp?v=e06385aea4" width="192" height="144" alt="" decoding="async" loading=lazy><span><b>Express</b><span class="sub">Pour les envois urgents.</span></span><svg class="go" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a></li><li><a href="https://wa.me/8613037808141?text=Bonjour%20Costa%2C%20je%20voudrais%20des%20informations%20sur%20le%20fret%20maritime."><img class="" src="/images/service-sea.webp?v=6e5db4c802" width="190" height="142" alt="" decoding="async" loading=lazy><span><b>Fret maritime</b><span class="sub">Pour les gros volumes, par bateau jusqu’à Douala.</span></span><svg class="go" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a></li><li><a href="https://wa.me/8613037808141?text=Bonjour%20Costa%2C%20je%20voudrais%20des%20informations%20sur%20le%20change%20FCFA%20%E2%80%93%20yuan."><img class="" src="/images/service-exchange.webp?v=be06223602" width="160" height="120" alt="" decoding="async" loading=lazy><span><b>Change</b><span class="sub">Francs CFA contre yuans, pour payer vos fournisseurs.</span></span><svg class="go" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a></li><li><a href="https://wa.me/8613037808141?text=Bonjour%20Costa%2C%20je%20voudrais%20faire%20acheter%20des%20produits%20en%20Chine."><img class="" src="/images/service-purchasing.webp?v=dae04e46c3" width="153" height="115" alt="" decoding="async" loading=lazy><span><b>Achats en Chine</b><span class="sub">Costa achète pour vous auprès des fournisseurs.</span></span><svg class="go" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a></li><li><a href="https://wa.me/8613037808141?text=Bonjour%20Costa%2C%20je%20voudrais%20des%20informations%20sur%20le%20visa%20pour%20la%20Chine."><img class="" src="/images/service-visa.webp?v=ef071e589d" width="112" height="84" alt="" decoding="async" loading=lazy><span><b>Visa pour la Chine</b><span class="sub">Un accompagnement pour votre demande de visa.</span></span><svg class="go" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a></li></ul></section>
+<section id="contact"><h2>Parler à Costa</h2><p class="sub">Une question sur un colis ou un envoi ? Écrivez à Costa.</p><a class="primary" href="https://wa.me/8613037808141?text=Bonjour%20Costa%2C%20j%E2%80%99ai%20une%20question.">Écrire sur WhatsApp</a></section>
+<section><h2>Où trouver Costa</h2><ul class="offices"><li><b>Yaoundé</b><p>Mokolo</p><a class="tel" href="tel:+237692544205">+237 692 54 42 05</a></li><li><b>Douala</b><p>Akwa, derrière l’hôtel Faya</p><a class="tel" href="tel:+237692239453">+237 692 23 94 53</a></li><li><b>Guangzhou</b><p>Room 103, First Floor, No. 10-12 Beizhan Road, Yuexiu District</p><p>广东省广州市越秀区北站路10-12号首层103房</p><a class="tel" href="tel:+8613037808141">+86 130 3780 8141</a><a class="tel" href="tel:+8618122297156">+86 181 2229 7156</a></li></ul></section>
+</main><footer></footer>
+<script>
+(() => {
+  const T = {"base": "", "slug": "costa-cargo", "lookup": "https://app.genu.cm/genu-api/freight/costa-cargo/parcel?ref=", "example": "COSTA-EXEMPLE", "example_html": "\u003cp class=\"example\">\u003cb>Exemple\u003c/b> Ce colis n’existe pas : il montre comment le suivi s’affiche.\u003c/p>\u003ch2 tabindex=\"-1\">COSTA-EXEMPLE\u003c/h2>\u003cp class=\"sub\">Par bateau · Étape 3 sur 7\u003c/p>\u003col class=\"steps\">\u003cli class=\"done\">\u003cspan class=\"node\">\u003csvg width=\"14\" height=\"14\" viewBox=\"0 0 24 24\" aria-hidden=\"true\">\u003cpath d=\"M5 12.500l4.500 4.500L19 7.500\"/>\u003c/svg>\u003c/span>\u003cdiv>\u003cb>Reçu en Chine\u003c/b>\u003cspan class=\"vh\"> (Étape faite)\u003c/span>\u003c/div>\u003c/li>\u003cli class=\"done\">\u003cspan class=\"node\">\u003csvg width=\"14\" height=\"14\" viewBox=\"0 0 24 24\" aria-hidden=\"true\">\u003cpath d=\"M5 12.500l4.500 4.500L19 7.500\"/>\u003c/svg>\u003c/span>\u003cdiv>\u003cb>Inscrit sur la liste de colisage\u003c/b>\u003cspan class=\"vh\"> (Étape faite)\u003c/span>\u003c/div>\u003c/li>\u003cli class=\"current\" aria-current=\"step\">\u003cspan class=\"node\">\u003c/span>\u003cdiv>\u003cb>En transit\u003c/b>\u003cspan class=\"vh\"> (Étape en cours)\u003c/span>\u003cp>Il est en route vers le Cameroun.\u003c/p>\u003c/div>\u003c/li>\u003cli class=\"upcoming\">\u003cspan class=\"node\">\u003c/span>\u003cdiv>\u003cb>Arrivé au port de Douala\u003c/b>\u003cspan class=\"vh\"> (Étape à venir)\u003c/span>\u003c/div>\u003c/li>\u003cli class=\"upcoming\">\u003cspan class=\"node\">\u003c/span>\u003cdiv>\u003cb>En dédouanement\u003c/b>\u003cspan class=\"vh\"> (Étape à venir)\u003c/span>\u003c/div>\u003c/li>\u003cli class=\"upcoming\">\u003cspan class=\"node\">\u003c/span>\u003cdiv>\u003cb>Disponible\u003c/b>\u003cspan class=\"vh\"> (Étape à venir)\u003c/span>\u003c/div>\u003c/li>\u003cli class=\"upcoming\">\u003cspan class=\"node\">\u003c/span>\u003cdiv>\u003cb>Livré\u003c/b>\u003cspan class=\"vh\"> (Étape à venir)\u003c/span>\u003c/div>\u003c/li>\u003c/ol>", "searching": "Recherche du colis…", "slow": "Le réseau est lent. La recherche continue…", "failed_title": "La recherche n’a pas abouti", "failed_text": "Le réseau est peut-être coupé ou trop lent. Votre référence est gardée : réessayez quand la connexion revient.", "retry": "Réessayer", "kept": "Pas de connexion. Voici ce que nous savions le {date}.", "empty_title": "Il manque la référence", "empty_text": "Écrivez la référence du colis, puis touchez « Suivre »."}, $ = (id) => document.getElementById(id), form = $("track"), field = $("ref"), box = $("result"), key = "freight:" + T.slug;
+  const norm = (s) => s.toUpperCase().replace(/[^\p{L}\p{N}]/gu, "");
+  const kept = () => { try { return JSON.parse(localStorage.getItem(key)); } catch { return null; } };
+  const keep = (v) => { try { localStorage.setItem(key, JSON.stringify(v)); } catch {  } };
+  let turn = 0, waiting = "";
+  const show = (kind, html) => { box.hidden = false; box.dataset.kind = kind; box.innerHTML = html; };
+  const say = (kind, title, text) => { show(kind, "<h2 tabindex=-1></h2><p></p>"); box.querySelector("h2").textContent = title; box.querySelector("p").textContent = text; };
+  const land = () => { box.querySelector("h2")?.focus({ preventScroll: true }); const r = box.getBoundingClientRect(); if (r.top < 0 || r.bottom > innerHeight) box.scrollIntoView({ block: "start" }); };
+  function failed(ref) {
+    const old = kept(); waiting = ref;
+    if (old && norm(old.ref) === norm(ref)) {
+      show("kept", old.html); const p = document.createElement("p"); p.className = "kept";
+      p.textContent = T.kept.replace("{date}", new Date(old.at).toLocaleString("fr-FR", { day: "numeric", month: "long", hour: "2-digit", minute: "2-digit" })); box.prepend(p);
+    } else say("failed", T.failed_title, T.failed_text);
+    const b = document.createElement("button"); b.className = "ghost"; b.type = "button"; b.textContent = T.retry; b.onclick = () => search(ref); box.append(b); land();
+  }
+  async function search(ref) {
+    const mine = ++turn; waiting = ""; field.value = ref;
+    history.replaceState(null, "", T.base + "/" + (norm(ref) ? "?ref=" + encodeURIComponent(ref) : ""));
+    if (!norm(ref)) { say("empty", T.empty_title, T.empty_text); field.focus(); return; }
+    if (norm(ref) === norm(T.example)) { form.removeAttribute("aria-busy"); show("found", T.example_html); land(); return; }
+    form.setAttribute("aria-busy", "true"); show("searching", "<p></p>"); box.firstChild.textContent = T.searching; land();
+    const stop = new AbortController(), slow = setTimeout(() => { if (mine === turn) box.firstChild.textContent = T.slow; }, 6000), end = setTimeout(() => stop.abort(), 25000);
+    try {
+      const r = await fetch(T.lookup + encodeURIComponent(ref), { signal: stop.signal, cache: "no-store" }), { kind, html } = await r.json();
+      if (!kind) throw new Error("not our answer");
+      if (mine !== turn) return;
+      show(kind, html); if (kind === "found") keep({ ref, html, at: Date.now() }); land();
+    } catch { if (mine === turn) failed(ref); }
+    finally { clearTimeout(slow); clearTimeout(end); if (mine === turn) form.removeAttribute("aria-busy"); }
+  }
+  form.addEventListener("submit", (e) => { e.preventDefault(); field.blur(); search(field.value.trim()); });
+  $("example").addEventListener("click", (e) => { e.preventDefault(); search(e.currentTarget.dataset.ref); });
+  addEventListener("online", () => { if (waiting) search(waiting); });
+  const asked = new URLSearchParams(location.search).get("ref");
+  if (asked && !box.dataset.kind) search(asked.slice(0, 40)); else if (box.dataset.kind) land();
+  if (box.dataset.kind === "found") keep({ ref: asked, html: box.innerHTML, at: Date.now() });
+  if ("serviceWorker" in navigator) addEventListener("load", () => navigator.serviceWorker.register(T.base + "/sw.js", { scope: T.base || "/" }).catch(() => {}));
+})();
+</script></body></html>
