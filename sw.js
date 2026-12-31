@@ -1,4 +1,4 @@
-const FILES = ["/", "/images/logo.webp?v=2e64f9f2ad", "/images/icon.png?v=afad353b0f", "/images/card-air.webp?v=283c161029", "/images/card-sea.webp?v=664e1fe234", "/images/card-battery.webp?v=251d9cab06", "/images/card-grouping.webp?v=b92c0ddcf2", "/images/card-purchasing.webp?v=7cc86ede0b", "/images/card-exchange.webp?v=05417b939e", "/images/card-visa.webp?v=4d274353d4"], PREFIX = "freight-costa-cargo-", CACHE = PREFIX + "aeee3f6785", PAGE = FILES[0];
+const FILES = ["/", "/images/logo.webp?v=2e64f9f2ad", "/images/icon.png?v=afad353b0f", "/images/card-air.webp?v=283c161029", "/images/card-sea.webp?v=664e1fe234", "/images/card-battery.webp?v=251d9cab06", "/images/card-grouping.webp?v=b92c0ddcf2", "/images/card-purchasing.webp?v=7cc86ede0b", "/images/card-exchange.webp?v=05417b939e", "/images/card-visa.webp?v=4d274353d4"], PREFIX = "freight-costa-cargo-", CACHE = PREFIX + "df056d1436", PAGE = FILES[0];
 const path = (u) => new URL(u, location.origin).pathname;
 self.addEventListener("install", (e) => e.waitUntil(caches.open(CACHE).then((c) => c.addAll(FILES)).then(() => self.skipWaiting())));
 self.addEventListener("activate", (e) => e.waitUntil(caches.keys()

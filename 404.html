@@ -194,7 +194,7 @@ form .sub{margin:8px 0 14px}
 .primary{text-decoration:none}.ghost{color:inherit}.primary:active,.ghost:active,.cards a:active,.examples a:active,.tel:active{opacity:.6}
 a,button{touch-action:manipulation;user-select:none;-webkit-user-select:none}
 .tel{display:flex;align-items:center;min-height:44px;color:var(--brand-ink)}
-.wa{flex:none;margin-right:8px}.wa path{fill:#25d366;stroke:none}
+.wa{flex:none;margin-right:8px}.wa path{fill:var(--wa-badge);stroke:none}
 .tel{text-decoration:none;user-select:text;-webkit-user-select:text}
 #result{margin-top:20px;padding:16px;border-radius:var(--r-m);background:var(--surface);scroll-margin-top:12px}
 #result>p{margin:6px 0 0}#result .primary,#result .ghost{margin-top:16px}
@@ -226,7 +226,7 @@ svg path{fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;strok
 .cards img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}.cards li:first-child img{aspect-ratio:12/5}
 .cards b,.offices b{display:block;font-weight:500}.cards b,.cards .sub{margin:0 12px}.cards b{margin-top:8px}.cards .sub{display:block}
 dialog{box-sizing:border-box;width:100%;max-width:560px;max-height:92dvh;margin:auto auto 0;padding:0 16px calc(16px + env(safe-area-inset-bottom));overflow-y:auto;overscroll-behavior:contain;border:0;border-radius:16px 16px 0 0;background:var(--bg);color:var(--text)}
-dialog::backdrop{background:rgb(0 0 0/.55)}dialog form{position:sticky;top:0;display:flex;align-items:center;justify-content:space-between;padding:8px 0;background:var(--bg)}
+dialog::backdrop{background:var(--scrim)}dialog form{position:sticky;top:0;display:flex;align-items:center;justify-content:space-between;padding:8px 0;background:var(--bg)}
 .x{display:grid;place-items:center;width:48px;height:48px;margin-right:-12px;padding:0;border:0;background:none;color:inherit;cursor:pointer}
 dialog img{display:block;max-width:100%;height:auto;margin:0 auto;border-radius:var(--r-m)}dialog p{margin-top:14px}dialog dl{font-size:16px;line-height:22px}dialog .primary{position:sticky;bottom:0;margin-top:18px;box-shadow:0 0 0 8px var(--bg)}
 @media(prefers-reduced-motion:no-preference){dialog[open]{animation:sheet .2s ease-out}}@keyframes sheet{from{transform:translateY(40px);opacity:0}}
